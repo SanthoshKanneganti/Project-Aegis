@@ -1,0 +1,12 @@
+# Python Environments
+.venv/
+__pycache__/
+*.pyc
+
+# React & Node
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# Environment Variables (Security)
+.env
